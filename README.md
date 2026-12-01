@@ -1,6 +1,6 @@
 # Hey, I'm Tucker (Tux)
 
-I build the tools I wish existed across macOS, Windows, iOS, and small embedded hardware — and share how they come together at [tuxmakes.dev](https://tuxmakes.dev).
+I build the tools I wish existed across macOS, Windows, iOS, and small embedded hardware. I share how they come together at [tuxmakes.dev](https://tuxmakes.dev).
 
 ## Recent builds
 
