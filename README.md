@@ -18,4 +18,4 @@ I build the tools I wish existed across macOS, Windows, iOS, and small embedded 
 - [CenterSeat](https://github.com/btuckerc/center-seat) — movie-seat ranking; live searches require a configured data provider.
 - [boilerplate](https://github.com/btuckerc/boilerplate) — my macOS and Linux workspace setup with chezmoi and mise.
 
-[tuxmakes.dev](https://tuxmakes.dev) · [btuckerc.dev](https://btuckerc.dev) · [X (@TuxMakes)](https://x.com/tuxmakes) · [Twitch](https://www.twitch.tv/tuxmakes) · [YouTube](https://www.youtube.com/@tuxmakes)
+[tuxmakes.dev](https://tuxmakes.dev) · [btuckerc.dev](https://btuckerc.dev) · [X (@TuxMakes)](https://x.com/tuxmakes) · [Twitch](https://www.twitch.tv/itux) · [YouTube](https://www.youtube.com/@tuxmakes)
